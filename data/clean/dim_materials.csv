@@ -1,0 +1,230 @@
+material_id,material_description,category,uom,standard_cost_sar,safety_stock,reorder_point,abc_class
+MAT-00001,MRO Spare Parts Component #001,MRO Spare Parts,EA,613.62,47,97,A
+MAT-00002,Safety & PPE Component #002,Safety & PPE,MTR,412.21,36,92,C
+MAT-00003,Electrical & Instrumentation Component #003,Electrical & Instrumentation,MTR,6120.07,23,74,B
+MAT-00004,Electrical & Instrumentation Component #004,Electrical & Instrumentation,EA,2213.6,24,53,A
+MAT-00005,MRO Spare Parts Component #005,MRO Spare Parts,SET,2018.35,47,95,C
+MAT-00006,MRO Spare Parts Component #006,MRO Spare Parts,MTR,4218.06,32,63,B
+MAT-00007,MRO Spare Parts Component #007,MRO Spare Parts,MTR,4440.98,25,40,C
+MAT-00008,Safety & PPE Component #008,Safety & PPE,KG,811.74,14,68,A
+MAT-00009,Safety & PPE Component #009,Safety & PPE,EA,659.64,33,72,B
+MAT-00010,Electrical & Instrumentation Component #010,Electrical & Instrumentation,SET,2085.95,43,101,B
+MAT-00011,MRO Spare Parts Component #011,MRO Spare Parts,MTR,4139.92,22,70,A
+MAT-00012,IT & Networking Hardware Component #012,IT & Networking Hardware,BOX,10568.52,49,94,C
+MAT-00013,MRO Spare Parts Component #013,MRO Spare Parts,KG,4496.05,14,30,C
+MAT-00014,Electrical & Instrumentation Component #014,Electrical & Instrumentation,EA,6111.15,13,66,B
+MAT-00015,Safety & PPE Component #015,Safety & PPE,BOX,743.51,15,66,C
+MAT-00016,IT & Networking Hardware Component #016,IT & Networking Hardware,EA,578.53,36,51,A
+MAT-00017,Packaging & Consumables Component #017,Packaging & Consumables,BOX,339.6,34,92,C
+MAT-00018,IT & Networking Hardware Component #018,IT & Networking Hardware,PKT,9641.42,12,70,C
+MAT-00019,Packaging & Consumables Component #019,Packaging & Consumables,EA,354.38,37,72,B
+MAT-00020,MRO Spare Parts Component #020,MRO Spare Parts,MTR,2312.5,14,53,C
+MAT-00021,MRO Spare Parts Component #021,MRO Spare Parts,MTR,770.27,44,95,A
+MAT-00022,MRO Spare Parts Component #022,MRO Spare Parts,PKT,3219.23,20,58,C
+MAT-00023,Safety & PPE Component #023,Safety & PPE,EA,595.09,12,27,C
+MAT-00024,Safety & PPE Component #024,Safety & PPE,EA,185.14,38,69,A
+MAT-00025,IT & Networking Hardware Component #025,IT & Networking Hardware,MTR,5583.94,49,88,C
+MAT-00026,Packaging & Consumables Component #026,Packaging & Consumables,PKT,73.78,32,58,B
+MAT-00027,Safety & PPE Component #027,Safety & PPE,KG,672.29,33,59,C
+MAT-00028,MRO Spare Parts Component #028,MRO Spare Parts,SET,2329.38,15,61,B
+MAT-00029,MRO Spare Parts Component #029,MRO Spare Parts,BOX,677.03,14,71,B
+MAT-00030,Electrical & Instrumentation Component #030,Electrical & Instrumentation,KG,4197.51,27,60,B
+MAT-00031,MRO Spare Parts Component #031,MRO Spare Parts,KG,1045.83,26,83,B
+MAT-00032,Packaging & Consumables Component #032,Packaging & Consumables,SET,184.45,11,47,B
+MAT-00033,MRO Spare Parts Component #033,MRO Spare Parts,MTR,2582.88,32,73,C
+MAT-00034,Safety & PPE Component #034,Safety & PPE,MTR,317.5,36,62,C
+MAT-00036,Packaging & Consumables Component #036,Packaging & Consumables,PKT,373.99,39,59,C
+MAT-00037,Electrical & Instrumentation Component #037,Electrical & Instrumentation,BOX,5461.13,30,56,C
+MAT-00038,IT & Networking Hardware Component #038,IT & Networking Hardware,EA,1522.9,29,46,C
+MAT-00039,Packaging & Consumables Component #039,Packaging & Consumables,SET,128.65,12,52,A
+MAT-00040,Electrical & Instrumentation Component #040,Electrical & Instrumentation,EA,5078.61,22,77,C
+MAT-00041,Electrical & Instrumentation Component #041,Electrical & Instrumentation,EA,2600.43,44,90,C
+MAT-00042,Electrical & Instrumentation Component #042,Electrical & Instrumentation,PKT,2551.31,14,51,C
+MAT-00043,Safety & PPE Component #043,Safety & PPE,MTR,312.64,40,89,C
+MAT-00044,Electrical & Instrumentation Component #044,Electrical & Instrumentation,EA,4397.54,25,55,B
+MAT-00045,Electrical & Instrumentation Component #045,Electrical & Instrumentation,EA,1205.5,31,78,C
+MAT-00046,Packaging & Consumables Component #046,Packaging & Consumables,PKT,240.17,49,73,C
+MAT-00047,Electrical & Instrumentation Component #047,Electrical & Instrumentation,SET,3108.76,15,67,A
+MAT-00049,IT & Networking Hardware Component #049,IT & Networking Hardware,EA,10899.18,17,74,B
+MAT-00050,MRO Spare Parts Component #050,MRO Spare Parts,KG,2249.22,21,80,B
+MAT-00051,MRO Spare Parts Component #051,MRO Spare Parts,PKT,1160.79,13,65,C
+MAT-00052,Safety & PPE Component #052,Safety & PPE,MTR,644.94,35,85,A
+MAT-00053,Electrical & Instrumentation Component #053,Electrical & Instrumentation,SET,3719.44,24,78,C
+MAT-00054,IT & Networking Hardware Component #054,IT & Networking Hardware,PKT,9258.24,29,75,C
+MAT-00055,Safety & PPE Component #055,Safety & PPE,PKT,568.09,46,66,B
+MAT-00056,Safety & PPE Component #056,Safety & PPE,EA,516.56,29,67,B
+MAT-00057,Packaging & Consumables Component #057,Packaging & Consumables,BOX,270.49,46,78,B
+MAT-00058,IT & Networking Hardware Component #058,IT & Networking Hardware,PKT,444.15,17,59,B
+MAT-00059,Safety & PPE Component #059,Safety & PPE,EA,578.59,22,62,B
+MAT-00060,MRO Spare Parts Component #060,MRO Spare Parts,PKT,2883.09,38,85,C
+MAT-00061,Packaging & Consumables Component #061,Packaging & Consumables,PKT,323.38,29,73,C
+MAT-00062,IT & Networking Hardware Component #062,IT & Networking Hardware,PKT,9416.76,48,83,A
+MAT-00063,Safety & PPE Component #063,Safety & PPE,KG,432.08,39,83,C
+MAT-00064,Safety & PPE Component #064,Safety & PPE,BOX,935.73,48,69,C
+MAT-00065,Packaging & Consumables Component #065,Packaging & Consumables,EA,155.33,39,54,A
+MAT-00066,Safety & PPE Component #066,Safety & PPE,PKT,477.97,41,95,B
+MAT-00067,IT & Networking Hardware Component #067,IT & Networking Hardware,MTR,5027.18,49,67,A
+MAT-00068,IT & Networking Hardware Component #068,IT & Networking Hardware,PKT,9654.41,32,58,C
+MAT-00069,IT & Networking Hardware Component #069,IT & Networking Hardware,EA,4566.52,11,68,A
+MAT-00071,Electrical & Instrumentation Component #071,Electrical & Instrumentation,EA,5467.83,39,71,B
+MAT-00072,MRO Spare Parts Component #072,MRO Spare Parts,EA,3873.62,34,68,C
+MAT-00073,IT & Networking Hardware Component #073,IT & Networking Hardware,SET,500.85,37,86,C
+MAT-00074,Electrical & Instrumentation Component #074,Electrical & Instrumentation,PKT,1699.93,36,69,B
+MAT-00075,Electrical & Instrumentation Component #075,Electrical & Instrumentation,KG,2109.93,44,90,B
+MAT-00076,MRO Spare Parts Component #076,MRO Spare Parts,BOX,3999.15,20,73,A
+MAT-00077,Electrical & Instrumentation Component #077,Electrical & Instrumentation,MTR,4911.01,23,57,C
+MAT-00078,Electrical & Instrumentation Component #078,Electrical & Instrumentation,EA,2839.13,21,60,C
+MAT-00079,MRO Spare Parts Component #079,MRO Spare Parts,KG,3179.39,49,97,B
+MAT-00080,Safety & PPE Component #080,Safety & PPE,EA,484.65,46,76,B
+MAT-00081,MRO Spare Parts Component #081,MRO Spare Parts,EA,976.74,12,51,B
+MAT-00082,Packaging & Consumables Component #082,Packaging & Consumables,SET,154.03,35,70,C
+MAT-00083,Packaging & Consumables Component #083,Packaging & Consumables,BOX,234.05,40,99,C
+MAT-00084,IT & Networking Hardware Component #084,IT & Networking Hardware,PKT,4005.31,19,74,C
+MAT-00085,Packaging & Consumables Component #085,Packaging & Consumables,KG,254.25,39,81,B
+MAT-00086,Packaging & Consumables Component #086,Packaging & Consumables,EA,145.61,19,41,C
+MAT-00087,MRO Spare Parts Component #087,MRO Spare Parts,MTR,2563.98,21,47,C
+MAT-00088,Electrical & Instrumentation Component #088,Electrical & Instrumentation,PKT,3296.16,27,84,C
+MAT-00089,IT & Networking Hardware Component #089,IT & Networking Hardware,MTR,10845.26,42,69,A
+MAT-00090,MRO Spare Parts Component #090,MRO Spare Parts,KG,534.86,32,66,C
+MAT-00091,Electrical & Instrumentation Component #091,Electrical & Instrumentation,EA,3006.59,30,51,C
+MAT-00092,Electrical & Instrumentation Component #092,Electrical & Instrumentation,BOX,384.82,14,31,A
+MAT-00093,Packaging & Consumables Component #093,Packaging & Consumables,BOX,224.02,28,78,A
+MAT-00094,Packaging & Consumables Component #094,Packaging & Consumables,EA,170.72,14,63,C
+MAT-00095,Safety & PPE Component #095,Safety & PPE,SET,304.42,18,55,B
+MAT-00097,MRO Spare Parts Component #097,MRO Spare Parts,BOX,2246.15,30,46,B
+MAT-00098,Safety & PPE Component #098,Safety & PPE,BOX,803.11,41,79,B
+MAT-00099,Safety & PPE Component #099,Safety & PPE,MTR,468.87,19,72,B
+MAT-00100,Electrical & Instrumentation Component #100,Electrical & Instrumentation,EA,6334.27,23,59,B
+MAT-00101,Packaging & Consumables Component #101,Packaging & Consumables,EA,75.93,38,80,A
+MAT-00102,MRO Spare Parts Component #102,MRO Spare Parts,BOX,125.88,46,102,A
+MAT-00103,MRO Spare Parts Component #103,MRO Spare Parts,BOX,2822.96,14,50,C
+MAT-00104,IT & Networking Hardware Component #104,IT & Networking Hardware,EA,10215.81,33,70,C
+MAT-00106,IT & Networking Hardware Component #106,IT & Networking Hardware,SET,11037.71,20,60,C
+MAT-00107,Packaging & Consumables Component #107,Packaging & Consumables,MTR,161.42,49,97,B
+MAT-00108,Safety & PPE Component #108,Safety & PPE,BOX,580.68,41,69,B
+MAT-00109,Electrical & Instrumentation Component #109,Electrical & Instrumentation,EA,632.55,22,75,B
+MAT-00110,IT & Networking Hardware Component #110,IT & Networking Hardware,MTR,2111.03,10,54,C
+MAT-00111,IT & Networking Hardware Component #111,IT & Networking Hardware,PKT,3908.27,39,59,C
+MAT-00112,IT & Networking Hardware Component #112,IT & Networking Hardware,MTR,1853.07,15,60,A
+MAT-00113,Electrical & Instrumentation Component #113,Electrical & Instrumentation,EA,6744.97,30,56,A
+MAT-00114,Safety & PPE Component #114,Safety & PPE,EA,565.79,49,81,C
+MAT-00115,MRO Spare Parts Component #115,MRO Spare Parts,KG,2452.32,45,67,B
+MAT-00116,Electrical & Instrumentation Component #116,Electrical & Instrumentation,BOX,4087.66,12,32,C
+MAT-00117,Packaging & Consumables Component #117,Packaging & Consumables,KG,22.36,43,60,B
+MAT-00118,Packaging & Consumables Component #118,Packaging & Consumables,KG,117.73,44,86,C
+MAT-00119,Safety & PPE Component #119,Safety & PPE,MTR,651.8,25,63,C
+MAT-00120,IT & Networking Hardware Component #120,IT & Networking Hardware,SET,11803.49,40,61,C
+MAT-00121,Packaging & Consumables Component #121,Packaging & Consumables,KG,337.39,10,41,B
+MAT-00122,Packaging & Consumables Component #122,Packaging & Consumables,SET,375.31,13,57,C
+MAT-00123,Safety & PPE Component #123,Safety & PPE,BOX,914.43,15,41,A
+MAT-00124,Packaging & Consumables Component #124,Packaging & Consumables,BOX,384.6,44,69,B
+MAT-00125,Packaging & Consumables Component #125,Packaging & Consumables,SET,370.74,39,83,C
+MAT-00126,MRO Spare Parts Component #126,MRO Spare Parts,MTR,3312.97,39,78,C
+MAT-00127,Safety & PPE Component #127,Safety & PPE,PKT,861.18,14,60,C
+MAT-00128,Safety & PPE Component #128,Safety & PPE,MTR,214.07,13,47,A
+MAT-00129,IT & Networking Hardware Component #129,IT & Networking Hardware,MTR,4619.16,49,100,C
+MAT-00130,Electrical & Instrumentation Component #130,Electrical & Instrumentation,KG,2245.0,25,55,C
+MAT-00131,IT & Networking Hardware Component #131,IT & Networking Hardware,PKT,7281.03,26,66,B
+MAT-00132,MRO Spare Parts Component #132,MRO Spare Parts,SET,1750.36,17,48,A
+MAT-00133,IT & Networking Hardware Component #133,IT & Networking Hardware,SET,8262.06,16,33,C
+MAT-00134,Electrical & Instrumentation Component #134,Electrical & Instrumentation,MTR,771.8,19,55,C
+MAT-00135,IT & Networking Hardware Component #135,IT & Networking Hardware,BOX,2544.74,21,79,C
+MAT-00136,MRO Spare Parts Component #136,MRO Spare Parts,EA,1230.43,28,48,B
+MAT-00137,MRO Spare Parts Component #137,MRO Spare Parts,SET,2965.87,48,93,A
+MAT-00138,IT & Networking Hardware Component #138,IT & Networking Hardware,MTR,3643.07,20,49,C
+MAT-00139,Electrical & Instrumentation Component #139,Electrical & Instrumentation,PKT,6696.76,46,88,C
+MAT-00141,Safety & PPE Component #141,Safety & PPE,KG,807.36,13,61,C
+MAT-00142,Safety & PPE Component #142,Safety & PPE,EA,259.26,16,51,C
+MAT-00143,IT & Networking Hardware Component #143,IT & Networking Hardware,BOX,8861.28,33,81,B
+MAT-00145,Electrical & Instrumentation Component #145,Electrical & Instrumentation,PKT,917.18,47,72,A
+MAT-00146,IT & Networking Hardware Component #146,IT & Networking Hardware,BOX,10180.77,20,62,B
+MAT-00147,MRO Spare Parts Component #147,MRO Spare Parts,MTR,1167.82,27,81,C
+MAT-00148,Safety & PPE Component #148,Safety & PPE,KG,338.87,44,83,B
+MAT-00149,IT & Networking Hardware Component #149,IT & Networking Hardware,PKT,2060.86,19,35,C
+MAT-00150,MRO Spare Parts Component #150,MRO Spare Parts,SET,2370.48,41,68,C
+MAT-00151,IT & Networking Hardware Component #151,IT & Networking Hardware,EA,5299.57,31,62,A
+MAT-00152,MRO Spare Parts Component #152,MRO Spare Parts,PKT,2213.17,48,100,A
+MAT-00153,IT & Networking Hardware Component #153,IT & Networking Hardware,BOX,2611.45,32,54,A
+MAT-00154,IT & Networking Hardware Component #154,IT & Networking Hardware,BOX,11014.65,14,29,C
+MAT-00155,MRO Spare Parts Component #155,MRO Spare Parts,KG,1852.99,28,66,A
+MAT-00156,Packaging & Consumables Component #156,Packaging & Consumables,MTR,346.41,49,100,B
+MAT-00157,Packaging & Consumables Component #157,Packaging & Consumables,SET,387.87,16,61,A
+MAT-00158,Packaging & Consumables Component #158,Packaging & Consumables,KG,336.76,23,67,C
+MAT-00159,Electrical & Instrumentation Component #159,Electrical & Instrumentation,PKT,1527.98,41,65,B
+MAT-00160,IT & Networking Hardware Component #160,IT & Networking Hardware,PKT,177.36,35,74,B
+MAT-00161,Packaging & Consumables Component #161,Packaging & Consumables,EA,200.6,12,62,A
+MAT-00162,Electrical & Instrumentation Component #162,Electrical & Instrumentation,PKT,2738.68,35,56,B
+MAT-00163,Safety & PPE Component #163,Safety & PPE,KG,451.52,39,67,C
+MAT-00164,MRO Spare Parts Component #164,MRO Spare Parts,SET,4279.52,28,66,A
+MAT-00165,MRO Spare Parts Component #165,MRO Spare Parts,EA,3820.12,37,78,B
+MAT-00166,IT & Networking Hardware Component #166,IT & Networking Hardware,PKT,9032.98,45,72,C
+MAT-00167,Electrical & Instrumentation Component #167,Electrical & Instrumentation,PKT,2133.59,36,67,B
+MAT-00168,Electrical & Instrumentation Component #168,Electrical & Instrumentation,KG,2807.01,39,94,C
+MAT-00169,Safety & PPE Component #169,Safety & PPE,SET,864.05,30,59,C
+MAT-00170,Safety & PPE Component #170,Safety & PPE,SET,402.54,23,58,A
+MAT-00171,Packaging & Consumables Component #171,Packaging & Consumables,KG,285.33,13,33,C
+MAT-00172,IT & Networking Hardware Component #172,IT & Networking Hardware,BOX,4019.58,10,61,C
+MAT-00173,Packaging & Consumables Component #173,Packaging & Consumables,MTR,114.91,44,100,A
+MAT-00174,Packaging & Consumables Component #174,Packaging & Consumables,BOX,71.16,21,48,C
+MAT-00176,Electrical & Instrumentation Component #176,Electrical & Instrumentation,BOX,4191.3,48,96,C
+MAT-00177,MRO Spare Parts Component #177,MRO Spare Parts,SET,4394.61,22,60,C
+MAT-00178,Safety & PPE Component #178,Safety & PPE,PKT,395.06,10,56,C
+MAT-00179,IT & Networking Hardware Component #179,IT & Networking Hardware,PKT,11240.86,27,80,B
+MAT-00180,Packaging & Consumables Component #180,Packaging & Consumables,KG,213.38,31,65,B
+MAT-00181,Packaging & Consumables Component #181,Packaging & Consumables,PKT,384.63,19,76,C
+MAT-00182,Packaging & Consumables Component #182,Packaging & Consumables,MTR,316.72,49,108,C
+MAT-00183,MRO Spare Parts Component #183,MRO Spare Parts,BOX,2100.24,29,75,C
+MAT-00184,Electrical & Instrumentation Component #184,Electrical & Instrumentation,KG,1834.74,21,56,B
+MAT-00185,IT & Networking Hardware Component #185,IT & Networking Hardware,PKT,9820.26,18,46,A
+MAT-00186,IT & Networking Hardware Component #186,IT & Networking Hardware,MTR,4133.14,10,45,C
+MAT-00187,IT & Networking Hardware Component #187,IT & Networking Hardware,EA,9325.88,15,57,B
+MAT-00188,Safety & PPE Component #188,Safety & PPE,EA,203.15,49,106,B
+MAT-00189,Safety & PPE Component #189,Safety & PPE,PKT,887.93,34,62,A
+MAT-00190,Packaging & Consumables Component #190,Packaging & Consumables,BOX,335.25,15,41,C
+MAT-00191,IT & Networking Hardware Component #191,IT & Networking Hardware,MTR,1475.36,36,82,A
+MAT-00193,Electrical & Instrumentation Component #193,Electrical & Instrumentation,PKT,6746.76,36,52,C
+MAT-00194,MRO Spare Parts Component #194,MRO Spare Parts,PKT,3298.43,13,33,B
+MAT-00195,IT & Networking Hardware Component #195,IT & Networking Hardware,EA,5183.61,28,52,C
+MAT-00196,Electrical & Instrumentation Component #196,Electrical & Instrumentation,MTR,5378.13,24,69,C
+MAT-00197,Packaging & Consumables Component #197,Packaging & Consumables,MTR,145.23,26,51,C
+MAT-00198,MRO Spare Parts Component #198,MRO Spare Parts,EA,4027.73,29,56,C
+MAT-00199,Packaging & Consumables Component #199,Packaging & Consumables,KG,77.18,13,41,A
+MAT-00200,Safety & PPE Component #200,Safety & PPE,SET,25.48,12,30,C
+MAT-00201,MRO Spare Parts Component #201,MRO Spare Parts,MTR,2964.72,11,59,A
+MAT-00202,MRO Spare Parts Component #202,MRO Spare Parts,MTR,3885.44,15,42,C
+MAT-00203,Safety & PPE Component #203,Safety & PPE,SET,110.8,42,76,C
+MAT-00204,Safety & PPE Component #204,Safety & PPE,KG,720.9,20,44,C
+MAT-00205,Electrical & Instrumentation Component #205,Electrical & Instrumentation,BOX,2571.28,28,61,B
+MAT-00206,Electrical & Instrumentation Component #206,Electrical & Instrumentation,EA,905.51,40,89,A
+MAT-00207,MRO Spare Parts Component #207,MRO Spare Parts,SET,3719.02,17,34,C
+MAT-00208,Packaging & Consumables Component #208,Packaging & Consumables,SET,279.68,15,38,B
+MAT-00209,MRO Spare Parts Component #209,MRO Spare Parts,PKT,4392.25,45,103,A
+MAT-00211,MRO Spare Parts Component #211,MRO Spare Parts,MTR,2517.26,32,64,C
+MAT-00212,Safety & PPE Component #212,Safety & PPE,KG,70.75,11,67,B
+MAT-00213,Electrical & Instrumentation Component #213,Electrical & Instrumentation,MTR,2910.81,20,46,C
+MAT-00214,IT & Networking Hardware Component #214,IT & Networking Hardware,BOX,4716.63,32,80,C
+MAT-00215,MRO Spare Parts Component #215,MRO Spare Parts,MTR,2575.48,22,65,A
+MAT-00216,IT & Networking Hardware Component #216,IT & Networking Hardware,PKT,2665.48,10,51,C
+MAT-00217,Electrical & Instrumentation Component #217,Electrical & Instrumentation,SET,6065.87,16,35,B
+MAT-00218,Packaging & Consumables Component #218,Packaging & Consumables,BOX,39.09,47,77,C
+MAT-00219,Safety & PPE Component #219,Safety & PPE,BOX,653.56,17,33,A
+MAT-00220,Safety & PPE Component #220,Safety & PPE,BOX,416.03,18,56,A
+MAT-00221,Electrical & Instrumentation Component #221,Electrical & Instrumentation,SET,2253.46,44,74,A
+MAT-00222,Safety & PPE Component #222,Safety & PPE,KG,269.95,24,80,B
+MAT-00223,Packaging & Consumables Component #223,Packaging & Consumables,EA,391.51,45,91,A
+MAT-00224,MRO Spare Parts Component #224,MRO Spare Parts,EA,2820.4,14,47,C
+MAT-00225,Packaging & Consumables Component #225,Packaging & Consumables,KG,347.02,40,86,C
+MAT-00226,Safety & PPE Component #226,Safety & PPE,BOX,396.17,11,28,C
+MAT-00227,MRO Spare Parts Component #227,MRO Spare Parts,BOX,3644.33,33,89,C
+MAT-00228,IT & Networking Hardware Component #228,IT & Networking Hardware,PKT,6000.01,29,57,B
+MAT-00229,Packaging & Consumables Component #229,Packaging & Consumables,EA,251.82,25,61,B
+MAT-00230,IT & Networking Hardware Component #230,IT & Networking Hardware,PKT,1373.91,17,67,C
+MAT-00231,Safety & PPE Component #231,Safety & PPE,SET,403.02,24,58,C
+MAT-00232,IT & Networking Hardware Component #232,IT & Networking Hardware,SET,11203.44,47,94,B
+MAT-00233,IT & Networking Hardware Component #233,IT & Networking Hardware,SET,6880.02,28,60,C
+MAT-00234,IT & Networking Hardware Component #234,IT & Networking Hardware,SET,3950.48,32,90,B
+MAT-00235,Safety & PPE Component #235,Safety & PPE,MTR,178.61,13,50,B
+MAT-00236,Packaging & Consumables Component #236,Packaging & Consumables,MTR,242.88,18,67,B
+MAT-00237,Safety & PPE Component #237,Safety & PPE,KG,882.94,43,66,C
+MAT-00238,Packaging & Consumables Component #238,Packaging & Consumables,SET,397.94,12,65,C
+MAT-00239,Packaging & Consumables Component #239,Packaging & Consumables,EA,16.87,33,75,C

@@ -1,0 +1,31 @@
+{
+  "run_timestamp_utc": "2026-12-10 18:48:09",
+  "tables": {
+    "dim_vendors": {
+      "raw_rows": 85,
+      "clean_rows": 80,
+      "quarantined_rows": 5
+    },
+    "dim_materials": {
+      "raw_rows": 240,
+      "clean_rows": 229,
+      "quarantined_rows": 11
+    },
+    "fact_purchase_orders": {
+      "raw_rows": 1200,
+      "clean_rows": 1132,
+      "quarantined_rows": 68
+    },
+    "fact_inventory_movements": {
+      "raw_rows": 4200,
+      "clean_rows": 3991,
+      "quarantined_rows": 209
+    },
+    "fact_operations_tickets": {
+      "raw_rows": 900,
+      "clean_rows": 900,
+      "quarantined_rows": 0
+    }
+  },
+  "total_quarantined": 293
+}

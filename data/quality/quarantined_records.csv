@@ -1,0 +1,294 @@
+dq_source_table,dq_failure_reason,dq_detected_at
+dim_vendors,Duplicate VAT number,2026-12-10 18:48:09
+dim_vendors,Duplicate VAT number,2026-12-10 18:48:09
+dim_vendors,Duplicate VAT number,2026-12-10 18:48:09
+dim_vendors,Duplicate VAT number,2026-12-10 18:48:09
+dim_vendors,Duplicate VAT number,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+dim_materials,Missing or non-positive standard_cost_sar,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Orphaned vendor_id or material_id,2026-12-10 18:48:09
+fact_purchase_orders,Non-positive ordered_qty,2026-12-10 18:48:09
+fact_purchase_orders,Non-positive ordered_qty,2026-12-10 18:48:09
+fact_purchase_orders,Non-positive ordered_qty,2026-12-10 18:48:09
+fact_purchase_orders,Non-positive ordered_qty,2026-12-10 18:48:09
+fact_purchase_orders,Non-positive ordered_qty,2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Invalid or future movement_date (> 2027-01-01),2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09
+fact_inventory_movements,Orphaned material_id,2026-12-10 18:48:09

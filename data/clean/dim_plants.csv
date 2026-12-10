@@ -1,0 +1,5 @@
+plant_code,plant_name,city,region,plant_type
+WH-DMM-01,Dammam Central Hub,Dammam,Eastern Province,Central Warehouse
+WH-JUB-02,Jubail Industrial Depot,Jubail,Eastern Province,Industrial Plant
+WH-KHB-03,Al Khobar Commercial Store,Al Khobar,Eastern Province,Distribution Center
+WH-DHA-04,Dhahran Tech & MRO Center,Dhahran,Eastern Province,MRO & IT Hub

@@ -1,0 +1,86 @@
+vendor_id,vendor_name,vat_number,city,country,payment_terms,avg_lead_time_days,vendor_rating,is_active
+VND-0001,Gulf Automation Systems,387273812792013,Dhahran,Saudi Arabia,NET45,4,3.37,True
+VND-0002,Petro Tech Solutions,378502573179123,Jeddah,Saudi Arabia,NET60,17,3.43,True
+VND-0003,Red Sea Tech Solutions,393408848996363,Dhahran,Saudi Arabia,NET45,17,4.68,True
+VND-0004,Eastern Tech Solutions,330451484960623,Al Khobar,Saudi Arabia,NET30,13,3.31,True
+VND-0005,Red Sea Automation Systems,378227896607673,Jubail,Saudi Arabia,NET60,16,4.95,True
+VND-0006,Khobar Tech Solutions,380054514736633,Jeddah,Saudi Arabia,IMMEDIATE,6,4.04,True
+VND-0007,Saudi Industrial Supplies Co.,371474405791813,Dhahran,Saudi Arabia,NET30,20,4.94,True
+VND-0008,Oasis Engineering Services,343341373543133,Jubail,Saudi Arabia,NET30,11,3.54,True
+VND-0009,  dhahran industrial supplies co.  ,330421841414573,Riyadh,Saudi Arabia,NET45,13,3.99,True
+VND-0010,Petro Logistics & Trading LLC,373023859180193,Riyadh,Saudi Arabia,NET30,8,4.7,True
+VND-0011,Dhahran Automation Systems,335949529353713,Jeddah,Saudi Arabia,NET45,7,3.45,True
+VND-0012,Petro Automation Systems,310662604277593,Jubail,Saudi Arabia,IMMEDIATE,17,4.4,True
+VND-0013,Saudi Safety Equipment Ltd.,351302419798443,Jubail,Saudi Arabia,IMMEDIATE,12,3.45,True
+VND-0014,Najd Logistics & Trading LLC,370156266561133,Dammam,Saudi Arabia,net60,11,4.22,True
+VND-0015,Gulf Automation Systems,359822146059213,Dhahran,Saudi Arabia,NET60,4,3.75,True
+VND-0016,Najd Safety Equipment Ltd.,349304565030903,Dammam,Saudi Arabia,IMMEDIATE,7,3.94,True
+VND-0017,Al-Faisal Automation Systems,315247246752013,Dammam,Saudi Arabia,NET30,19,3.73,True
+VND-0018,  jubail tech solutions  ,360132893710703,Dhahran,Saudi Arabia,NET60,17,4.4,True
+VND-0019,Dhahran Engineering Services,325027562791693,Al Khobar,Saudi Arabia,IMMEDIATE,9,3.36,True
+VND-0020,Al-Sharqiya Automation Systems,351568950722623,Riyadh,Saudi Arabia,NET60,6,4.1,True
+VND-0021,Al-Faisal Logistics & Trading LLC,350154064801653,Al Khobar,Saudi Arabia,NET60,6,3.74,True
+VND-0022,Khobar Safety Equipment Ltd.,342563134949803,Dhahran,Saudi Arabia,IMMEDIATE,4,3.41,True
+VND-0023,Khobar Hardware Trading,372973642042963,Al Khobar,Saudi Arabia,IMMEDIATE,11,4.94,True
+VND-0024,Dammam Logistics & Trading LLC,374520117024303,Riyadh,Saudi Arabia,IMMEDIATE,11,3.69,True
+VND-0025,Gulf Industrial Supplies Co.,351019866085023,Al Khobar,Saudi Arabia,IMMEDIATE,16,3.75,True
+VND-0026,Dammam Automation Systems,325909550464523,Dhahran,Saudi Arabia,NET45,19,4.57,True
+VND-0027,  saudi automation systems  ,366457795663213,Dhahran,Saudi Arabia,NET45,5,4.37,True
+VND-0028,Najd Safety Equipment Ltd.,347422666195353,Dammam,Saudi Arabia,immediate,3,4.09,True
+VND-0029,Arabian Engineering Services,319306267095023,Dhahran,Saudi Arabia,NET30,6,3.51,True
+VND-0030,Najd Engineering Services,362295502573023,Jeddah,Saudi Arabia,NET45,9,4.26,True
+VND-0031,Jubail Industrial Supplies Co.,353407309324853,Dammam,Saudi Arabia,IMMEDIATE,11,3.35,True
+VND-0032,Oasis Logistics & Trading LLC,354163629491903,Al Khobar,Saudi Arabia,NET45,20,4.23,True
+VND-0033,Najd Tech Solutions,339841209760823,Riyadh,Saudi Arabia,NET45,13,3.99,True
+VND-0034,Saudi Logistics & Trading LLC,384366273177483,Dammam,Saudi Arabia,NET30,20,3.45,True
+VND-0035,Jubail Tech Solutions,370501608373573,Jubail,Saudi Arabia,NET30,5,4.39,True
+VND-0036,  jubail automation systems  ,379178274272583,Riyadh,Saudi Arabia,NET45,5,4.85,True
+VND-0037,Al-Faisal Logistics & Trading LLC,359936722245223,Jubail,Saudi Arabia,NET30,13,4.69,True
+VND-0038,Khobar Tech Solutions,338542500354043,Riyadh,Saudi Arabia,NET30,21,3.72,True
+VND-0039,Eastern Tech Solutions,394243921304393,Jeddah,Saudi Arabia,NET45,6,3.28,True
+VND-0040,Arabian Engineering Services,399313800765013,Al Khobar,Saudi Arabia,NET30,19,4.55,True
+VND-0041,Red Sea Hardware Trading,356697252434773,Jubail,Saudi Arabia,IMMEDIATE,11,4.59,True
+VND-0042,Jubail Engineering Services,343629195598633,Dhahran,Saudi Arabia,immediate,4,4.54,True
+VND-0043,Khobar Logistics & Trading LLC,331687351750503,Dammam,Saudi Arabia,IMMEDIATE,3,4.7,True
+VND-0044,Gulf Hardware Trading,326134147734193,Dammam,Saudi Arabia,NET45,14,4.77,True
+VND-0045,  al-sharqiya logistics & trading llc  ,379966435441693,Jubail,Saudi Arabia,NET45,9,4.1,True
+VND-0046,Al-Faisal Tech Solutions,311254265893733,Dammam,Saudi Arabia,NET30,7,3.44,True
+VND-0047,Al-Sharqiya Safety Equipment Ltd.,355569693845853,Jeddah,Saudi Arabia,NET30,20,4.25,True
+VND-0048,Petro Engineering Services,382371207356393,Jubail,Saudi Arabia,NET30,16,4.53,True
+VND-0049,Red Sea Industrial Supplies Co.,393480629590573,Al Khobar,Saudi Arabia,NET30,4,3.74,True
+VND-0050,Khobar Industrial Supplies Co.,369657779148713,Al Khobar,Saudi Arabia,NET45,21,3.72,True
+VND-0051,Al-Faisal Hardware Trading,359967823809403,Al Khobar,Saudi Arabia,NET30,5,3.39,True
+VND-0052,Eastern Automation Systems,347720288738463,Dammam,Saudi Arabia,NET30,21,4.27,True
+VND-0053,Arabian Hardware Trading,352064344139973,Riyadh,Saudi Arabia,IMMEDIATE,15,3.23,True
+VND-0054,  oasis safety equipment ltd.  ,384648575339433,Dammam,Saudi Arabia,NET45,18,3.62,True
+VND-0055,Khobar Tech Solutions,388096505839833,Riyadh,Saudi Arabia,NET60,17,3.94,True
+VND-0056,Eastern Industrial Supplies Co.,348329387773613,Al Khobar,Saudi Arabia,net30,15,4.76,True
+VND-0057,Jubail Tech Solutions,331299612669773,Dhahran,Saudi Arabia,NET30,21,4.67,True
+VND-0058,Oasis Hardware Trading,315990297125963,Dammam,Saudi Arabia,NET45,14,3.46,True
+VND-0059,Arabian Automation Systems,322948473967403,Jubail,Saudi Arabia,NET45,20,3.5,True
+VND-0060,Al-Majd Logistics & Trading LLC,323825205567283,Jubail,Saudi Arabia,NET45,5,3.24,True
+VND-0061,Petro Industrial Supplies Co.,314804373936443,Jubail,Saudi Arabia,NET30,11,4.43,True
+VND-0062,Najd Automation Systems,338619198725683,Al Khobar,Saudi Arabia,IMMEDIATE,12,4.78,True
+VND-0063,  oasis automation systems  ,326334856863683,Dhahran,Saudi Arabia,NET30,19,3.65,True
+VND-0064,Dammam Safety Equipment Ltd.,347463618313283,Dhahran,Saudi Arabia,NET45,3,3.87,True
+VND-0065,Al-Majd Tech Solutions,385011269840963,Jeddah,Saudi Arabia,NET30,5,4.86,True
+VND-0066,Al-Sharqiya Safety Equipment Ltd.,385921745643783,Dammam,Saudi Arabia,IMMEDIATE,20,4.96,True
+VND-0067,Jubail Automation Systems,367823494839593,Dhahran,Saudi Arabia,IMMEDIATE,14,3.44,True
+VND-0068,Oasis Automation Systems,356280058317133,Dhahran,Saudi Arabia,IMMEDIATE,19,4.03,True
+VND-0069,Oasis Engineering Services,333981698575073,Riyadh,Saudi Arabia,NET60,4,4.06,True
+VND-0070,Arabian Logistics & Trading LLC,330931294647593,Al Khobar,Saudi Arabia,net45,9,3.86,True
+VND-0071,Oasis Engineering Services,371716901091023,Al Khobar,Saudi Arabia,NET45,7,4.91,True
+VND-0072,  jubail safety equipment ltd.  ,353281938547003,Jeddah,Saudi Arabia,IMMEDIATE,9,4.16,True
+VND-0073,Al-Faisal Automation Systems,382395264515223,Al Khobar,Saudi Arabia,NET60,13,4.34,True
+VND-0074,Saudi Industrial Supplies Co.,376140384607913,Jubail,Saudi Arabia,NET30,6,4.45,True
+VND-0075,Saudi Hardware Trading,365294176648763,Jeddah,Saudi Arabia,NET30,15,4.51,True
+VND-0076,Gulf Safety Equipment Ltd.,394234584043043,Dammam,Saudi Arabia,NET60,5,4.93,True
+VND-0077,Arabian Automation Systems,380436169416653,Al Khobar,Saudi Arabia,NET60,21,4.9,True
+VND-0078,Oasis Industrial Supplies Co.,363106830582243,Jubail,Saudi Arabia,NET30,4,4.31,True
+VND-0079,Arabian Logistics & Trading LLC,361518746263043,Dammam,Saudi Arabia,NET60,12,4.14,True
+VND-0080,Dhahran Automation Systems,381932024486073,Riyadh,Saudi Arabia,NET60,12,4.28,True
+VND-0081,Gulf Automation Systems (DUP),387273812792013,Dhahran,Saudi Arabia,NET45,4,3.37,True
+VND-0082,Dhahran Automation Systems (DUP),335949529353713,Jeddah,Saudi Arabia,NET45,7,3.45,True
+VND-0083,Al-Faisal Logistics & Trading LLC (DUP),350154064801653,Al Khobar,Saudi Arabia,NET60,6,3.74,True
+VND-0084,Jubail Industrial Supplies Co. (DUP),353407309324853,Dammam,Saudi Arabia,IMMEDIATE,11,3.35,True
+VND-0085,Red Sea Hardware Trading (DUP),356697252434773,Jubail,Saudi Arabia,IMMEDIATE,11,4.59,True
