@@ -29,18 +29,13 @@ The system simulates realistic SAP/ERP master and transactional data—complete 
 
 ## Architecture
 
-```text
-[1. ERP Data Generator] ---> data/raw/*.csv (with realistic MDM defects)
-         |
-         v
-[2. Python MDM & DQ Engine] ---> data/clean/*.csv + data/quality/dq_audit_report.json
-         |
-         +---> [3. SQL Server 2022 Loader] ---> EnterpriseERP_BI (Tables + Analytical Views)
-         |                                           |
-         |                                           v
-         |                                    [Power BI Desktop] (DAX & Interactive Dashboards)
-         |
-         +---> [4. Excel Reporter] ---> data/exports/ERP_Inventory_Operations_Report.xlsx
+```mermaid
+flowchart TD
+    A["1. ERP Data Generator<br/>(SAP-style Raw Extracts + MDM Defects)"] -->|data/raw/*.csv| B["2. Python MDM & DQ Engine<br/>(Deduplication, Standardization, Validation)"]
+    B -->|data/quality/*| Q["DQ Audit Report & Quarantine<br/>(dq_audit_report.json, quarantined_records.csv)"]
+    B -->|data/clean/*.csv| C["3. SQL Server 2022 Loader<br/>(EnterpriseERP_BI: Star Schema + KPI Views)"]
+    B -->|data/clean/*.csv| D["4. Excel Reporter<br/>(ERP_Inventory_Operations_Report.xlsx)"]
+    C -->|Import Mode + DAX| E["5. Power BI Desktop<br/>(3-Page Interactive Executive Dashboard)"]
 ```
 
 ---
