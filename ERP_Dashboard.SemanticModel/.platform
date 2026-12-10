@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ERP_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f445220e-1a9d-435b-b1fd-461da1995b20"
+  }
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Logs
+logs/
+*.log
+
+# Generated Data & Exports (keep folder structure)
+data/raw/*.csv
+data/clean/*.csv
+data/quality/*.csv
+data/quality/*.json
+data/exports/*.xlsx
+
+# Power BI & Office temp files
+~$*.xlsx
+*.pbix.tmp
+*.abf
+**/.pbi/localSettings.json
+
+# OS & IDE
+.vscode/
+.DS_Store
+Thumbs.db

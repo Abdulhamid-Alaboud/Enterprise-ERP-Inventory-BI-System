@@ -1,0 +1,195 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p3_tbl_vendor_otif",
+  "position": {
+    "x": 650,
+    "y": 392,
+    "z": 3,
+    "height": 305,
+    "width": 610,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_vendor_otif_performance"
+                    }
+                  },
+                  "Property": "vendor_name"
+                }
+              },
+              "queryRef": "vw_vendor_otif_performance.vendor_name",
+              "nativeQueryRef": "vendor_name",
+              "displayName": "Vendor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_vendor_otif_performance"
+                    }
+                  },
+                  "Property": "vendor_city"
+                }
+              },
+              "queryRef": "vw_vendor_otif_performance.vendor_city",
+              "nativeQueryRef": "vendor_city",
+              "displayName": "City"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_vendor_otif_performance"
+                        }
+                      },
+                      "Property": "total_pos"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_vendor_otif_performance.total_pos)",
+              "nativeQueryRef": "Sum of total_pos",
+              "displayName": "Total POs"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_vendor_otif_performance"
+                        }
+                      },
+                      "Property": "total_po_spend_sar"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_vendor_otif_performance.total_po_spend_sar)",
+              "nativeQueryRef": "Sum of total_po_spend_sar",
+              "displayName": "Spend (SAR)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Vendor OTIF %"
+                }
+              },
+              "queryRef": "_Measures.Vendor OTIF %",
+              "nativeQueryRef": "Vendor OTIF %"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_vendor_otif_performance"
+                        }
+                      },
+                      "Property": "avg_delivery_variance_days"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_vendor_otif_performance.avg_delivery_variance_days)",
+              "nativeQueryRef": "Sum of avg_delivery_variance_days",
+              "displayName": "Avg Variance (Days)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Vendor OTIF & Delivery Variance Summary'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

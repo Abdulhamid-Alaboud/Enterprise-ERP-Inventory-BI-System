@@ -1,0 +1,133 @@
+table vw_inventory_stock_on_hand
+	lineageTag: 4fcea9f7-e971-4553-bd0d-dd2e1227f8b4
+
+	column plant_code
+		dataType: string
+		lineageTag: 3c9d8922-7061-4009-8073-3f8b0bc76afe
+		summarizeBy: none
+		sourceColumn: plant_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_name
+		dataType: string
+		lineageTag: 7dfd6fd2-3de2-4d19-aa79-013092e5f11b
+		summarizeBy: none
+		sourceColumn: plant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: c128023e-5761-4afb-a6dd-2d99d4755852
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column material_id
+		dataType: string
+		lineageTag: d943a789-f370-4adb-b39c-64478cd8ede6
+		summarizeBy: none
+		sourceColumn: material_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column material_description
+		dataType: string
+		lineageTag: 34f239c0-2d75-4798-b481-31897dc64607
+		summarizeBy: none
+		sourceColumn: material_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: dbac08fb-9101-444c-9c22-a1f5c44e0b86
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column abc_class
+		dataType: string
+		lineageTag: 5d0a037b-5094-42ec-aefc-4bfedbdb7397
+		summarizeBy: none
+		sourceColumn: abc_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column uom
+		dataType: string
+		lineageTag: c5053433-93c3-40b5-81f4-d566470507a5
+		summarizeBy: none
+		sourceColumn: uom
+
+		annotation SummarizationSetBy = Automatic
+
+	column standard_cost_sar
+		dataType: double
+		lineageTag: 79795cd0-1d88-4d96-b590-06d59cbc6f4e
+		summarizeBy: sum
+		sourceColumn: standard_cost_sar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column safety_stock
+		dataType: int64
+		formatString: 0
+		lineageTag: ccd9dd64-2809-415a-b8c0-cc2c5845af09
+		summarizeBy: sum
+		sourceColumn: safety_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column reorder_point
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f663aef-6db6-470f-9265-edc86033b682
+		summarizeBy: sum
+		sourceColumn: reorder_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column stock_on_hand
+		dataType: int64
+		formatString: 0
+		lineageTag: 31339ee4-472d-4591-beb5-2fcc334c0d26
+		summarizeBy: sum
+		sourceColumn: stock_on_hand
+
+		annotation SummarizationSetBy = Automatic
+
+	column inventory_value_sar
+		dataType: double
+		lineageTag: 06872d04-c0e7-4710-bb79-1036352e7bce
+		summarizeBy: sum
+		sourceColumn: inventory_value_sar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column stock_health_status
+		dataType: string
+		lineageTag: e23b7961-9ec6-4223-bfa9-3cee2a8c16f9
+		summarizeBy: none
+		sourceColumn: stock_health_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_inventory_stock_on_hand = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Abdulhamid", "EnterpriseERP_BI"),
+				    dbo_vw_inventory_stock_on_hand = Source{[Schema="dbo",Item="vw_inventory_stock_on_hand"]}[Data]
+				in
+				    dbo_vw_inventory_stock_on_hand
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,114 @@
+table vw_stockout_and_reorder_alerts
+	lineageTag: 3ac99114-03a1-4db4-9e40-3cf4ac267ebe
+
+	column plant_code
+		dataType: string
+		lineageTag: fc81c10d-064e-441f-9e73-0c079f750d75
+		summarizeBy: none
+		sourceColumn: plant_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_name
+		dataType: string
+		lineageTag: e0b38494-a286-49ab-a586-1e9deed609fd
+		summarizeBy: none
+		sourceColumn: plant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 7cde71e3-c9d0-4f74-9dcd-9fd824fa9208
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column material_id
+		dataType: string
+		lineageTag: ab718d98-8ecc-43e8-9580-5da0efbbb966
+		summarizeBy: none
+		sourceColumn: material_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column material_description
+		dataType: string
+		lineageTag: 1c21f26e-02ab-4715-b8be-06c660110343
+		summarizeBy: none
+		sourceColumn: material_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 6fc83afe-48a4-4378-bc2a-8114d8d0ac3c
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column abc_class
+		dataType: string
+		lineageTag: a3f2538a-fad3-47f3-9c35-e14237a76dc7
+		summarizeBy: none
+		sourceColumn: abc_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column stock_on_hand
+		dataType: int64
+		formatString: 0
+		lineageTag: 57e030e5-6758-4aa3-9885-d8f0d33ad434
+		summarizeBy: sum
+		sourceColumn: stock_on_hand
+
+		annotation SummarizationSetBy = Automatic
+
+	column safety_stock
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c648ccb-8d85-41a1-8766-dd7a7d292883
+		summarizeBy: sum
+		sourceColumn: safety_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column reorder_point
+		dataType: int64
+		formatString: 0
+		lineageTag: 38eb81ac-5b13-46dd-8731-7ff0d29111bd
+		summarizeBy: sum
+		sourceColumn: reorder_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column units_below_reorder
+		dataType: int64
+		formatString: 0
+		lineageTag: 2421c5f7-08e1-48ca-b3c0-0c72a6c9b65d
+		summarizeBy: sum
+		sourceColumn: units_below_reorder
+
+		annotation SummarizationSetBy = Automatic
+
+	column stock_health_status
+		dataType: string
+		lineageTag: 9a8e3621-fc49-49d6-89f6-9516118406c1
+		summarizeBy: none
+		sourceColumn: stock_health_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_stockout_and_reorder_alerts = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Abdulhamid", "EnterpriseERP_BI"),
+				    dbo_vw_stockout_and_reorder_alerts = Source{[Schema="dbo",Item="vw_stockout_and_reorder_alerts"]}[Data]
+				in
+				    dbo_vw_stockout_and_reorder_alerts
+
+	annotation PBI_ResultType = Table
+

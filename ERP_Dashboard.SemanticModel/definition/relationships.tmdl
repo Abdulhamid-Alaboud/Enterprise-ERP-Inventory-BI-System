@@ -1,0 +1,21 @@
+relationship be77e5cd-9a02-4809-859c-a4e2e8f8cb41
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vw_daily_movement_trends.movement_date
+	toColumn: LocalDateTable_e54f9a52-0ffe-48f4-bb54-0644766a7d96.Date
+
+relationship rel_plants_to_stock_on_hand
+	fromColumn: vw_inventory_stock_on_hand.plant_code
+	toColumn: dim_plants.plant_code
+
+relationship rel_plants_to_stockout_alerts
+	fromColumn: vw_stockout_and_reorder_alerts.plant_code
+	toColumn: dim_plants.plant_code
+
+relationship rel_plants_to_daily_movements
+	fromColumn: vw_daily_movement_trends.plant_code
+	toColumn: dim_plants.plant_code
+
+relationship rel_plants_to_operations_sla
+	fromColumn: vw_operations_sla_metrics.plant_code
+	toColumn: dim_plants.plant_code
+

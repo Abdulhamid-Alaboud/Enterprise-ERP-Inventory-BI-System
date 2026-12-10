@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "6927b612c98d5690856f",
+    "page2_inventory_risk",
+    "page3_procurement_sla"
+  ],
+  "activePageName": "6927b612c98d5690856f"
+}

@@ -1,0 +1,326 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "vw_daily_movement_trends.movement_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_daily_movement_trends",
+			          "ConceptualProperty": "movement_date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Date": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_daily_movement_trends.movement_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_daily_movement_trends",
+			          "ConceptualProperty": "movement_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Movement Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_inventory_stock_on_hand.plant_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_inventory_stock_on_hand",
+			          "ConceptualProperty": "plant_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Plant": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_inventory_stock_on_hand.abc_class": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_inventory_stock_on_hand",
+			          "ConceptualProperty": "abc_class"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ABC Class": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_inventory_stock_on_hand.stock_health_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_inventory_stock_on_hand",
+			          "ConceptualProperty": "stock_health_status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Health Status": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_inventory_stock_on_hand.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_inventory_stock_on_hand",
+			          "ConceptualProperty": "category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Category": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_stockout_and_reorder_alerts.plant_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_stockout_and_reorder_alerts",
+			          "ConceptualProperty": "plant_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Plant": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_stockout_and_reorder_alerts.material_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_stockout_and_reorder_alerts",
+			          "ConceptualProperty": "material_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Material ID": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_stockout_and_reorder_alerts.material_description": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_stockout_and_reorder_alerts",
+			          "ConceptualProperty": "material_description"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Description": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_stockout_and_reorder_alerts.abc_class": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_stockout_and_reorder_alerts",
+			          "ConceptualProperty": "abc_class"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ABC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_stockout_and_reorder_alerts.stock_health_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_stockout_and_reorder_alerts",
+			          "ConceptualProperty": "stock_health_status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Health Status": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_operations_sla_metrics.priority": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_operations_sla_metrics",
+			          "ConceptualProperty": "priority"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Priority": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_operations_sla_metrics.ticket_category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_operations_sla_metrics",
+			          "ConceptualProperty": "ticket_category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Category": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_vendor_otif_performance.vendor_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_vendor_otif_performance",
+			          "ConceptualProperty": "vendor_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Vendor": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_vendor_otif_performance.vendor_city": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_vendor_otif_performance",
+			          "ConceptualProperty": "vendor_city"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "City": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

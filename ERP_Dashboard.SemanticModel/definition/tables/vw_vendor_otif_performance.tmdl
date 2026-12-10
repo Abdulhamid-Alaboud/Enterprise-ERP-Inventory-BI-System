@@ -1,0 +1,103 @@
+table vw_vendor_otif_performance
+	lineageTag: 3d404588-0c8e-4265-9395-6096cbe56ac0
+
+	column vendor_id
+		dataType: string
+		lineageTag: 50fba8e7-b03b-4303-82ff-f4a32e1c64f1
+		summarizeBy: none
+		sourceColumn: vendor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column vendor_name
+		dataType: string
+		lineageTag: 50eea99c-22ac-43c4-a463-6e55a697d154
+		summarizeBy: none
+		sourceColumn: vendor_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column vendor_city
+		dataType: string
+		lineageTag: e6af9878-6942-4f4b-a6f6-f6a02a83b831
+		summarizeBy: none
+		sourceColumn: vendor_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_terms
+		dataType: string
+		lineageTag: 0acc7981-f615-4299-b648-47971fa53b80
+		summarizeBy: none
+		sourceColumn: payment_terms
+
+		annotation SummarizationSetBy = Automatic
+
+	column vendor_rating
+		dataType: double
+		lineageTag: 4be54067-9fed-4569-b2c3-f46f50382fbc
+		summarizeBy: sum
+		sourceColumn: vendor_rating
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_pos
+		dataType: int64
+		formatString: 0
+		lineageTag: b38800ec-b370-45f8-a2c6-d0f314d45043
+		summarizeBy: sum
+		sourceColumn: total_pos
+
+		annotation SummarizationSetBy = Automatic
+
+	column completed_pos
+		dataType: int64
+		formatString: 0
+		lineageTag: e571bad3-2f97-42ed-831e-18796a993f8d
+		summarizeBy: sum
+		sourceColumn: completed_pos
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_po_spend_sar
+		dataType: double
+		lineageTag: b878467c-1dfe-4226-a4fb-56141e20436f
+		summarizeBy: sum
+		sourceColumn: total_po_spend_sar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column otif_pct
+		dataType: double
+		lineageTag: 716b6c4a-dbe7-42e7-9406-a2fb900e79d5
+		summarizeBy: sum
+		sourceColumn: otif_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column avg_delivery_variance_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 665ada4a-599d-4b46-8e4f-3627383b4a8a
+		summarizeBy: sum
+		sourceColumn: avg_delivery_variance_days
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_vendor_otif_performance = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Abdulhamid", "EnterpriseERP_BI"),
+				    dbo_vw_vendor_otif_performance = Source{[Schema="dbo",Item="vw_vendor_otif_performance"]}[Data]
+				in
+				    dbo_vw_vendor_otif_performance
+
+	annotation PBI_ResultType = Table
+

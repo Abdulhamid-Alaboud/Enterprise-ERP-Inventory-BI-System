@@ -1,0 +1,226 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p2_tbl_alerts",
+  "position": {
+    "x": 20,
+    "y": 78,
+    "z": 1,
+    "height": 622,
+    "width": 760,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_stockout_and_reorder_alerts"
+                    }
+                  },
+                  "Property": "plant_name"
+                }
+              },
+              "queryRef": "vw_stockout_and_reorder_alerts.plant_name",
+              "nativeQueryRef": "plant_name",
+              "displayName": "Plant"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_stockout_and_reorder_alerts"
+                    }
+                  },
+                  "Property": "material_id"
+                }
+              },
+              "queryRef": "vw_stockout_and_reorder_alerts.material_id",
+              "nativeQueryRef": "material_id",
+              "displayName": "Material ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_stockout_and_reorder_alerts"
+                    }
+                  },
+                  "Property": "material_description"
+                }
+              },
+              "queryRef": "vw_stockout_and_reorder_alerts.material_description",
+              "nativeQueryRef": "material_description",
+              "displayName": "Description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_stockout_and_reorder_alerts"
+                    }
+                  },
+                  "Property": "abc_class"
+                }
+              },
+              "queryRef": "vw_stockout_and_reorder_alerts.abc_class",
+              "nativeQueryRef": "abc_class",
+              "displayName": "ABC"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_stockout_and_reorder_alerts"
+                        }
+                      },
+                      "Property": "stock_on_hand"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_stockout_and_reorder_alerts.stock_on_hand)",
+              "nativeQueryRef": "Sum of stock_on_hand",
+              "displayName": "Stock On Hand"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_stockout_and_reorder_alerts"
+                        }
+                      },
+                      "Property": "reorder_point"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_stockout_and_reorder_alerts.reorder_point)",
+              "nativeQueryRef": "Sum of reorder_point",
+              "displayName": "Reorder Point"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_stockout_and_reorder_alerts"
+                        }
+                      },
+                      "Property": "units_below_reorder"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_stockout_and_reorder_alerts.units_below_reorder)",
+              "nativeQueryRef": "Sum of units_below_reorder",
+              "displayName": "Units Below Reorder"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_stockout_and_reorder_alerts"
+                    }
+                  },
+                  "Property": "stock_health_status"
+                }
+              },
+              "queryRef": "vw_stockout_and_reorder_alerts.stock_health_status",
+              "nativeQueryRef": "stock_health_status",
+              "displayName": "Health Status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actionable Stockout & Reorder Alerts'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

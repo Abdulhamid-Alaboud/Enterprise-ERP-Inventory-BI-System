@@ -1,0 +1,110 @@
+table vw_operations_sla_metrics
+	lineageTag: 49071dc0-0a2d-4edb-ad8c-b843b5a85f01
+
+	column plant_code
+		dataType: string
+		lineageTag: 18a2191d-a7ad-474a-b0b7-a7b768f7ed1e
+		summarizeBy: none
+		sourceColumn: plant_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_name
+		dataType: string
+		lineageTag: 996fedd7-00ce-46f4-a0b5-2baae8bc2270
+		summarizeBy: none
+		sourceColumn: plant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: a5c5858b-07db-45ec-a325-2fc645a5caa0
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_category
+		dataType: string
+		lineageTag: aa168bcd-83cb-47ac-9096-7dfbecb75832
+		summarizeBy: none
+		sourceColumn: ticket_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column priority
+		dataType: string
+		lineageTag: 8920edde-32f6-487e-a345-688bfcda8187
+		summarizeBy: none
+		sourceColumn: priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_tickets
+		dataType: int64
+		formatString: 0
+		lineageTag: ccc63279-5340-4fa8-8f2d-1b691894662f
+		summarizeBy: sum
+		sourceColumn: total_tickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column closed_tickets
+		dataType: int64
+		formatString: 0
+		lineageTag: f660afd4-d25b-412b-9b59-d6d885a5fc1c
+		summarizeBy: sum
+		sourceColumn: closed_tickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_met_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b2526c0-aa64-4ebc-89e8-9206172d7991
+		summarizeBy: sum
+		sourceColumn: sla_met_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_breached_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f246d3a-31c1-48cf-b0f1-e8aaa2a13701
+		summarizeBy: sum
+		sourceColumn: sla_breached_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_compliance_pct
+		dataType: double
+		lineageTag: 0a9e712a-689b-4141-b97c-4fa104b8b24d
+		summarizeBy: sum
+		sourceColumn: sla_compliance_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column avg_resolution_hours
+		dataType: double
+		lineageTag: 285e8435-3cbe-4f1a-9127-5702241d6ec3
+		summarizeBy: sum
+		sourceColumn: avg_resolution_hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition vw_operations_sla_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Abdulhamid", "EnterpriseERP_BI"),
+				    dbo_vw_operations_sla_metrics = Source{[Schema="dbo",Item="vw_operations_sla_metrics"]}[Data]
+				in
+				    dbo_vw_operations_sla_metrics
+
+	annotation PBI_ResultType = Table
+

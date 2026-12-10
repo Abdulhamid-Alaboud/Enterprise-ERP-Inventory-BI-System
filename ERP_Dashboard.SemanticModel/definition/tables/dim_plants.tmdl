@@ -1,0 +1,54 @@
+table dim_plants
+	lineageTag: 22222222-3333-4444-8555-666666666601
+
+	column plant_code
+		dataType: string
+		isKey
+		lineageTag: 22222222-3333-4444-8555-666666666602
+		summarizeBy: none
+		sourceColumn: plant_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_name
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666603
+		summarizeBy: none
+		sourceColumn: plant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666604
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666605
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_type
+		dataType: string
+		lineageTag: 22222222-3333-4444-8555-666666666606
+		summarizeBy: none
+		sourceColumn: plant_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_plants = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Abdulhamid", "EnterpriseERP_BI"),
+				    dbo_dim_plants = Source{[Schema="dbo",Item="dim_plants"]}[Data]
+				in
+				    dbo_dim_plants
+
+	annotation PBI_ResultType = Table
