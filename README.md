@@ -111,9 +111,3 @@ py -m pytest -v
 1. Open **Power BI Desktop** -> **Get Data** -> **SQL Server**.
 2. Server: `localhost` | Database: `EnterpriseERP_BI`.
 3. Select the analytical views (`vw_*`) and dimension/fact tables, then follow `docs/POWERBI_DAX_GUIDE.md`.
-
----
-
-## Dashboard Preview
-
-*(Add screenshots of your Power BI dashboard and SSMS views in `docs/screenshots/` after connecting Power BI Desktop.)*
